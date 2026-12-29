@@ -4,40 +4,6 @@
 
 I build AI products and help sell them. I'm the **Founding Sales Engineer at [Prosper AI](https://getprosper.ai)**, where I build **AI voice agents for healthcare** and turn them into demos, deals and new product capabilities. My background is in **Data Engineering** and **Machine Learning**, so I work where the technology meets customers: understanding what they need, building it, and showing them why it works.
 
----
-
-### 🛠️ Tech Stack
-
-**AI & Voice Agents**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/-RAG_Systems-00C853?style=flat)
-![AI Agents](https://img.shields.io/badge/-AI_Agents-8A2BE2?style=flat)
-![Voice AI](https://img.shields.io/badge/-Voice_AI-FF4F8B?style=flat)
-![EHR Integrations](https://img.shields.io/badge/-EHR_Integrations-0080A0?style=flat)
-
-**Data & Machine Learning**
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/-Deep%20Learning-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![Metabase](https://img.shields.io/badge/-Metabase-509EE3?style=flat&logo=metabase&logoColor=white)
-
-**Full Stack & Web**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-**Sales & Business**
-![HubSpot](https://img.shields.io/badge/-HubSpot-FF7A59?style=flat&logo=hubspot&logoColor=white)
-![Solution Architecture](https://img.shields.io/badge/-Solution_Architecture-623CE4?style=flat)
-![Go To Market](https://img.shields.io/badge/-Go_To_Market-333333?style=flat)
-
----
 
 ### 🔭 Current Focus
 
